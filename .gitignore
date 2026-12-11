@@ -1,0 +1,21 @@
+# WordPress secrets
+public/wp-config.php
+.env
+.env.*
+
+# WordPress user uploads and temporary files
+public/wp-content/uploads/
+public/wp-content/cache/
+public/wp-content/upgrade/
+public/wp-content/backup*/
+public/wp-content/debug.log
+
+# Database backups and logs
+*.sql
+*.sql.gz
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
